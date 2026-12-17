@@ -17,6 +17,7 @@
     "BYDDY",
     "NVDA",
     "AMD",
+    "ANT",
     "GOOG",
     "CLS",
     "TSM",
@@ -28,8 +29,7 @@
     "SPCX",
     "RKLB",
     "ECHO",
-    "TSAT",
-    "ANT"
+    "TSAT"
   ],
   "groups": {
     "All": [
