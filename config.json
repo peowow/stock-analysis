@@ -28,7 +28,8 @@
     "SPCX",
     "RKLB",
     "ECHO",
-    "TSAT"
+    "TSAT",
+    "ANT"
   ],
   "groups": {
     "All": [
@@ -58,7 +59,8 @@
       "SPCX",
       "RKLB",
       "ECHO",
-      "TSAT"
+      "TSAT",
+      "ANT"
     ],
     "Energy": [
       "VET.TO"
